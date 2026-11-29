@@ -4,7 +4,13 @@ This respository contains SageMath code to compute $p$-adic $L$-functions, Iwasa
 
 [On Iwasawa lambda-invariants for abelian number fields and random matrix heuristics](https://arxiv.org/abs/2207.06287) is a paper (2023) by Daniel Delbourgo and Heiko Knospe, published in [Math. Comp. 92 (2023), 1817-1836](https://doi.org/10.1090/mcom/3823). 
 
-[Special values of p-adic L-functions and Iwasawa λ-invariants of Dirichlet characters](https://rdcu.be/fvsB7) is a paper by Heiko Knospe, published in [Research in Number Theory 12, 76 (2026)](https://link.springer.com/article/10.1007/s40993-026-00762-x).
+[Special values of p-adic L-functions and Iwasawa λ-invariants of Dirichlet characters](https://rdcu.be/fvsB7) is a paper by Heiko Knospe, published in [Research in Number Theory 12, 76 (2026)](https://link.springer.com/article/10.1007/s40993-026-00762-x).   
+
+The repository [iwasawa-power-series](https://github.com/knospe/iwasawa-power-series) contains the computational code, algorithms, and numerical verification data accompanying the preprint **Refined random matrix conjectures for zeros of $p$-adic $L$-functions** by Heiko Knospe, Jiahe Shen, and Roger Van Peski available at [https://arxiv.org/abs/2611.17706](https://arxiv.org/abs/2611.17706).   
+
+The SageMath code used for the computations and to generate the data of the preprint **Ideal Lattices, Ideal Class Groups and 
+Parameter Security for Ring-LWE** is [is available here](class_numbers_cyclotomic_fields.ipynb). The relative class numbers of cyclotomic fields can be computed with [this SageMath script](minus_class_numbers.sage).
+
 
 ## SageMath Code 
 [Computation of the values of p-adic L-functions for Dirichlet characters](padic_lfunction_dirichlet.ipynb)   
@@ -15,6 +21,8 @@ This respository contains SageMath code to compute $p$-adic $L$-functions, Iwasa
 [Computation of 𝜆-invariants using special values of p-adic L-functions (sections 3 and 4 of the paper "Special values of p-adic L-functions and Iwasawa λ-invariants", rank 1 and rank 0 case)](lambda_special_values.ipynb)  
 [Efficient computation of the Iwasawa 𝜆-invariant for arbitary Dirichlet characters (section 5 of the "Special values" paper)](lambda_computation.ipynb)    
 [An alternative computation of the Iwasawa 𝜆-invariant using the value at s=1 (section 5 of the "Special values" paper)](lambda_computation_s=1.ipynb)    
+[Computations of class numbers of cyclotomic fields (Worksheet for the "Ideal lattices" paper)](class_numbers_cyclotomic_fields.ipynb)   
+[Efficient computation of relative class numbers (SageMath script for the "Ideal lattices" paper)](minus_class_numbers.sage)
 
 ## Data
 Tables of $\lambda$-invariants for small $\chi$ and $p$ are provided in an [Appendix](https://github.com/knospe/iwasawa/blob/main/Lambda_Invariants_Abelian_Number_Fields_appendix.pdf) to our paper on Iwasawa $\lambda$-invariants for abelian number fields. A text version of the data is available here:    
